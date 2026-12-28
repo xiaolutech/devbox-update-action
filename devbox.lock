@@ -1,41 +1,41 @@
 {
   "lockfile_version": "1",
   "packages": {
-    "biome@2.6.5": {
-      "last_modified": "2026-11-16T14:48:49Z",
-      "resolved": "github:NixOS/nixpkgs/e21fec321d73511849707a7585e4ea155ee4bf40#biome",
+    "biome@2.6.10": {
+      "last_modified": "2026-12-26T05:38:13Z",
+      "resolved": "github:NixOS/nixpkgs/dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0#biome",
       "source": "devbox-search",
-      "version": "2.6.5",
+      "version": "2.6.10",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/c44h0n1355i7rp94vzw1dwk0idjzm1qr-biome-2.6.5",
+              "path": "/nix/store/q7jj83ciz27grcvcxyz1nlfqx36vgazc-biome-2.6.10",
               "default": true
             }
           ],
-          "store_path": "/nix/store/c44h0n1355i7rp94vzw1dwk0idjzm1qr-biome-2.6.5"
+          "store_path": "/nix/store/q7jj83ciz27grcvcxyz1nlfqx36vgazc-biome-2.6.10"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/d66wgn006njs3k5d041v8mjl8rnx9g5v-biome-2.6.5",
+              "path": "/nix/store/4s76l22rv4czcpjjkv0gxh15w5w0a5h2-biome-2.6.10",
               "default": true
             }
           ],
-          "store_path": "/nix/store/d66wgn006njs3k5d041v8mjl8rnx9g5v-biome-2.6.5"
+          "store_path": "/nix/store/4s76l22rv4czcpjjkv0gxh15w5w0a5h2-biome-2.6.10"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/39cnsxr9mixmqcm2lr1yw2rvghvv3gr8-biome-2.6.5",
+              "path": "/nix/store/vza5pvn2h3jybz3w23ffdk6qyszjfzbw-biome-2.6.10",
               "default": true
             }
           ],
-          "store_path": "/nix/store/39cnsxr9mixmqcm2lr1yw2rvghvv3gr8-biome-2.6.5"
+          "store_path": "/nix/store/vza5pvn2h3jybz3w23ffdk6qyszjfzbw-biome-2.6.10"
         }
       }
     },
